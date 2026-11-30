@@ -14,7 +14,7 @@ spec:
   project: jjforge-dev
   source:
     repoURL: oci://ghcr.io/nca-apprentices/charts/jjforge
-    targetRevision: 0.8.0
+    targetRevision: 0.9.0
     path: .
     helm:
       valuesObject:
@@ -37,6 +37,11 @@ spec:
           # The app secret of database/values.yaml's cluster. A chart without
           # it ignores it.
           database: { secretName: jjforge-db-app }
+        # Half of prod's requests, with prod's limits.
+        web:
+          resources:
+            requests: { cpu: 5m, memory: 32Mi }
+            limits: { memory: 64Mi }
         # sync/v1 on stores/seaweedfs.yaml's bucket, for the tokens of
         # oidc.yaml's issuer.
         vcs:
