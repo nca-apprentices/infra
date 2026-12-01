@@ -437,6 +437,7 @@ Replace the cluster key when it leaks or an operator leaves:
 1. Create a new key as [bootstrap.md](bootstrap.md#5-create-the-cluster-secrets)
    describes, and replace the `cluster` key in `.sops.yaml` with its public
    half.
+
 2. Re-encrypt the cluster's secrets to it, and rotate each credential they
    hold, since the old key reads every earlier version in Git:
 
@@ -566,6 +567,7 @@ status page shows the alert pipeline down. To renew it:
    `nca-apprentices` as the resource owner, access to `infra` only, and
    read and write access to Issues. Remind the admins team a week before it
    expires.
+
 2. Set `token` with `sops edit secrets/platform/github-alerts.enc.yaml`,
    then commit and push. Once Argo CD has synced, restart the receiver:
 
