@@ -58,9 +58,9 @@ the app's reach:
   `network` ApplicationSet renders from `platform/charts/network` under the
   platform's project. They admit ingress from the namespace itself and from the
   platform only. `jjforge-dev` can't reach `jjforge-prod`. Within the
-  namespace, only the app's client, such as ncaleague's `backend`, reaches
-  the database and Redpanda. Every pod reaches SeaweedFS's S3 port, which
-  checks a key, and nothing else of it.
+  namespace, the database and Redpanda admit only the app's client, such as
+  ncaleague's `backend`. Every pod reaches SeaweedFS's S3 port, which checks a
+  key, and nothing else of it.
   Outbound, pods reach only their namespace, DNS, the API server, and the
   OpenTelemetry Collector, see [Telemetry](#telemetry). In `prod` the backups
   also reach their bucket, and no pod reaches anything else outside the
