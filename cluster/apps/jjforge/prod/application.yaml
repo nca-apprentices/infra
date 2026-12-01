@@ -14,7 +14,7 @@ spec:
   project: jjforge-prod
   source:
     repoURL: oci://ghcr.io/nca-apprentices/charts/jjforge
-    targetRevision: 0.8.0
+    targetRevision: 0.9.0
     path: .
     helm:
       valuesObject:
@@ -34,6 +34,12 @@ spec:
           # The app secret of database/values.yaml's cluster. A chart without
           # it ignores it.
           database: { secretName: jjforge-db-app }
+        # nginx used about 7 MB under `mise run up`. It starts a worker per
+        # core, so the node's cores need more.
+        web:
+          resources:
+            requests: { cpu: 10m, memory: 64Mi }
+            limits: { memory: 64Mi }
         vcs:
           resources:
             requests: { cpu: 50m, memory: 128Mi }
