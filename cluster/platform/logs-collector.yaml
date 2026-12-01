@@ -12,7 +12,7 @@ spec:
   source:
     repoURL: https://victoriametrics.github.io/helm-charts
     chart: victoria-logs-collector
-    targetRevision: "0.3.8"
+    targetRevision: "0.3.9"
     helm:
       releaseName: logs-collector
       valuesObject:

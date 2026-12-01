@@ -136,7 +136,7 @@ spec:
             - { name: work, mountPath: /work }
       containers:
         - name: connect
-          image: docker.redpanda.com/redpandadata/connect:4.117.0@sha256:b6df7ca0c506578c8cc8b0cd223c117366bbeac84365f95944d339f0165b551c
+          image: docker.redpanda.com/redpandadata/connect:4.119.0@sha256:64a140553f57eaefe897ad9613b9190e30a51e08fa8cdc9ebb02120440654fa7
           args: [run, /work/connect.yaml]
           securityContext:
             allowPrivilegeEscalation: false
