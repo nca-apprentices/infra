@@ -43,11 +43,11 @@ terraform {
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.28.1"
+      version = "5.29.0"
     }
     minio = {
       source  = "aminueza/minio"
-      version = "3.46.3"
+      version = "3.46.4"
     }
     tls = {
       source  = "hashicorp/tls"
