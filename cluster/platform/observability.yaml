@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://victoriametrics.github.io/helm-charts
     chart: victoria-metrics-k8s-stack
-    targetRevision: "0.99.0"
+    targetRevision: "0.100.2"
     helm:
       releaseName: observability
       valuesObject:
@@ -178,7 +178,7 @@ spec:
             # which is why it runs only when nothing is there.
             initContainers:
               - name: restore
-                image: victoriametrics/vmrestore:v1.157.0@sha256:4d699b20a3593392febc9e7d405b73be9ce08f690512d927031b7fab713e950c
+                image: victoriametrics/vmrestore:v1.158.0@sha256:ac8b4369870a0ba2a52b86b6a179b12ca2ae31e0b1751d628dc0458d779610fd
                 command: [sh, -c]
                 args:
                   - |
