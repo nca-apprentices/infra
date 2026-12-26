@@ -39,15 +39,15 @@ terraform {
   required_providers {
     hcloud = {
       source  = "hetznercloud/hcloud"
-      version = "1.70.2"
+      version = "1.72.0"
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.29.0"
+      version = "5.30.0"
     }
     minio = {
       source  = "aminueza/minio"
-      version = "3.46.4"
+      version = "3.49.0"
     }
     tls = {
       source  = "hashicorp/tls"
