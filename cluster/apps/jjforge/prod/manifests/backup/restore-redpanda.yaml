@@ -101,7 +101,7 @@ spec:
         seccompProfile: { type: RuntimeDefault }
       initContainers:
         - name: topics
-          image: rclone/rclone:1.76.0@sha256:7cbeec24a44f206067597c0368be4de90ae19a64d5113c7d1938bd737a81e466
+          image: rclone/rclone:1.76.1@sha256:62dae32d3bf7a5d665b6bdb184ae8a154f94a4ef3481de0172d9f25768166134
           command: [sh, /etc/connect/topics.sh]
           securityContext:
             allowPrivilegeEscalation: false
@@ -136,7 +136,7 @@ spec:
             - { name: work, mountPath: /work }
       containers:
         - name: connect
-          image: docker.redpanda.com/redpandadata/connect:4.119.0@sha256:64a140553f57eaefe897ad9613b9190e30a51e08fa8cdc9ebb02120440654fa7
+          image: docker.redpanda.com/redpandadata/connect:4.124.0@sha256:9c6d280b7d89c8730c301552f6d8531c9162c9ad184ba1cf49d749d0ae76fa03
           args: [run, /work/connect.yaml]
           securityContext:
             allowPrivilegeEscalation: false

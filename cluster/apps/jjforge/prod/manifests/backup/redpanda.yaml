@@ -62,7 +62,7 @@ spec:
         seccompProfile: { type: RuntimeDefault }
       containers:
         - name: connect
-          image: docker.redpanda.com/redpandadata/connect:4.119.0@sha256:64a140553f57eaefe897ad9613b9190e30a51e08fa8cdc9ebb02120440654fa7
+          image: docker.redpanda.com/redpandadata/connect:4.124.0@sha256:9c6d280b7d89c8730c301552f6d8531c9162c9ad184ba1cf49d749d0ae76fa03
           args: [run, /etc/connect/connect.yaml]
           securityContext:
             allowPrivilegeEscalation: false
